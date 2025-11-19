@@ -1,2 +1,8 @@
 streamlit
 openai
+requests
+beautifulsoup4
+Pillow
+lxml
+selenium
+webdriver-manager
